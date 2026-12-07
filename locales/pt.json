@@ -1,0 +1,22 @@
+{
+    "placer.rotate": "Rodar",
+    "placer.confirm": "Colocar",
+    "placer.cancel": "Cancelar",
+    "notification.just_resting": "Está a descansar...",
+    "notification.recovering": "Está a descansar e a recuperar...",
+    "notification.recovered": "Sente-se recuperado",
+    "notification.bed_in_use": "A cama está a ser utilizada",
+    "notification.too_far": "Demasiado longe",
+    "notification.bed_limit": "Não pode colocar mais de %d camas",
+    "notification.missing_item": "Já não tem esta cama",
+    "notification.place_failed": "Não foi possível colocar a cama, tente novamente",
+    "notification.not_owner": "Esta cama não é sua",
+    "notification.no_space": "Não tem espaço para a cama",
+    "notification.unknown_bed": "Cama desconhecida",
+    "progress.recovering": "A recuperar...",
+    "progress.placing": "A colocar...",
+    "nui.help_text": "PRIMA [%s] PARA SE LEVANTAR",
+    "target.lie_down": "Deitar-se",
+    "target.get_out": "Levantar-se",
+    "target.pick_up": "Apanhar"
+}

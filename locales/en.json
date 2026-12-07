@@ -1,0 +1,22 @@
+{
+    "placer.rotate": "Rotate",
+    "placer.confirm": "Place",
+    "placer.cancel": "Cancel",
+    "notification.just_resting": "You're resting...",
+    "notification.recovering": "You're resting and recovering...",
+    "notification.recovered": "You're feeling recovered",
+    "notification.bed_in_use": "The bed is in use",
+    "notification.too_far": "Too far away",
+    "notification.bed_limit": "You can't place more than %d beds",
+    "notification.missing_item": "You don't have this bed anymore",
+    "notification.place_failed": "Couldn't place the bed, try again",
+    "notification.not_owner": "This bed isn't yours",
+    "notification.no_space": "You don't have space for the bed",
+    "notification.unknown_bed": "Unknown bed",
+    "progress.recovering": "Recovering...",
+    "progress.placing": "Placing...",
+    "nui.help_text": "PRESS [%s] TO GET OUT",
+    "target.lie_down": "Lie down",
+    "target.get_out": "Get out",
+    "target.pick_up": "Pick up"
+}

@@ -1,0 +1,95 @@
+:root {
+  --zx-accent: #02f1b5;
+  --zx-info: #3d8bfd;
+  --zx-error: #f4442e;
+  --zx-bg: rgba(12, 14, 20, 0.92);
+  --zx-text: #f2f4f8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Eyes-closed effect while lying down */
+.vignette {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.85) 45%,
+    rgba(0, 0, 0, 1) 60%
+  );
+  opacity: 0;
+  transition: opacity 3s ease;
+  pointer-events: none;
+}
+
+.vignette.visible {
+  opacity: 1;
+}
+
+.helper-text {
+  position: absolute;
+  left: 50%;
+  bottom: 6vh;
+  transform: translateX(-50%);
+  margin: 0;
+  padding: 0.5em 1.2em;
+  color: var(--zx-text);
+  font-size: clamp(12px, 1.4vw, 18px);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  border-bottom: 2px solid var(--zx-accent);
+  white-space: nowrap;
+}
+
+.toasts {
+  position: fixed;
+  top: 4vh;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.toast {
+  max-width: min(90vw, 420px);
+  padding: 10px 18px;
+  color: var(--zx-text);
+  font-size: clamp(12px, 1.1vw, 15px);
+  font-weight: 500;
+  background: var(--zx-bg);
+  border-left: 4px solid var(--zx-info);
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  transform: translateY(-8px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.toast.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.toast.success {
+  border-left-color: var(--zx-accent);
+}
+
+.toast.error {
+  border-left-color: var(--zx-error);
+}
